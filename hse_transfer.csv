@@ -1,0 +1,937 @@
+School Code,"School Name, Address, Pin, Phone No, Email",School Type/ Management Category,"Local Body 
+Taluk Name",Educational District,Assembly Constituency,Course Code,School Gender,Second Language,,,,
+11001,"GOVT GHSS DOWN HILL,MALAPPURAM,MALAPPURAM 
+Pin: 676519 
+Phone No: 04832731684 
+Email ID: gghssmpm1@gmail.com",Government,"Malappuram(M)
+Eranad",Malappuram,Malappuram,"1,10,11,39",Girls,"1,2,3,6",,,,
+11002,"GOVT HSS, PANDIKKAD, MALAPPURAM 
+Pin: 676521 
+Phone No: 04832780916 
+Email ID: ghss11002@gmail.com",Government,"Pandikkadu
+Eranad",Malappuram,Manjeri,"1,10,34,38,39",Co-Education,"1,2,3",,,,
+11003,"GOVT MHSS, PERINTHALMANNA, MALAPPURAM 
+Pin: 679322 
+Phone No: 04933228010 
+Email ID: gmhss11003pmna@gmail.com",Government,"Perunthalmanna(M)
+Perinthalmanna",Malappuram,Perinthalmanna,"1,5,10,11,39",Co-Education,"1,2,3",,,,
+11004,"DEVDHAR GOVT HSS,THANUR,MALAPPUARM 
+Pin: 676307 
+Phone No: 04942580360 
+Email ID: dghsstanur11004@gmail.com",Government,"Thanaloor
+Thirur",Tirurangadi,Tanur,"1,5,11,34,38,39",Co-Education,"1,2,3",,,,5
+11005,"GOVT BOYS HSS,TIRUR,TIRUR P O, MALAPPURAM 
+Pin: 676105 
+Phone No: 04942421933 
+Email ID: tirurgbhss@gmail.com",Government,"Tirur(M)
+Thirur",Tirur,Tirur,"1,10,11,38",Co-Education,"1,2,3",,,,7
+11006,"GOVT HSS,THIRURANGADI,MALAPPURAM 
+Pin: 676306 
+Phone No: 04942463461 
+Email ID: principal11006@gmail.com",Government,"Thiroorangadi(M)
+Thiroorangadi",Tirurangadi,Tirurangadi,"1,10,11,39",Co-Education,"1,2,3",,,,33
+11007,"GOVT VMC HSS,WANDOOR,MALAPPURAM 
+Pin: 679328 
+Phone No: 04931247680 
+Email ID: wdrvmcghss@gmail.com",Government,"Wandoor
+Nilambur",Vandoor,Wandoor,"1,10,11,39",Co-Education,"1,2,3",,,,34
+11008,"GOVT HSS,PULLENGODE,MALAPPPUARM 
+Pin: 676525 
+Phone No: 04931257766 
+Email ID: pullangodeghss@gmail.com",Government,"Chokkad
+Nilambur",Vandoor,Wandoor,"1,11,38",Co-Education,"1,3",,,,39
+11009,"GOVT HSS,MUTHEDATHU,MALAPPUARM 
+Pin: 679331 
+Phone No: 04931274778 
+Email ID: ghssmoothedath@gmail.com",Government,"Moothedam
+Nilambur",Vandoor,Nilambur,"1,11,36,38",Co-Education,"1,3",,,,44
+11010,"GOVT BOYS HSS,MANJERY,MALAPPURAM 
+Pin: 676121 
+Phone No: 04832769430 
+Email ID: gbhssmanjeri11010@gmail.com",Government,"Manchery(M)
+Eranad",Malappuram,Manjeri,"1,5,11,38",Co-Education,"1,2,3,4",,,,
+11011,"GOVT RAJAH S HSS, KOTTAKKAL, MALAPPUARAM 
+Pin: 676503 
+Phone No: 04832747663 
+Email ID: grhss11011@gmail.com",Government,"Kottakkal(M)
+Thirur",Malappuram,Kottakkal,"1,11,37",Co-Education,"1,2,3,6",,,,
+11012,"GOVT HSS, KOKKUR, MALAPPURAM 
+Pin: 679591 
+Phone No: 04942651169 
+Email ID: principalghsskokkur@gmail.com",Government,"Alankode
+Ponnani",Tirur,Ponnani,"11,38,39",Co-Education,"1,2,3",,,,
+11013,"GOVT HSS,VAZHAKKAD,MALAPPURAM 
+Pin: 673640 
+Phone No: 04832728960 
+Email ID: principalghssvkd@gmail.com",Government,"Vazhakkad
+Kondotty",Malappuram,Kondotty,"1,5,30,34,39",Co-Education,"1,2,3,6",,,,
+11014,"GOVT HSS,KUNNAKKAVU,MALAPPURAM 
+Pin: 679340 
+Phone No: 04933230500 
+Email ID: ghsskunnakkavu11014@gmail.com",Government,"Elamkulam
+Perinthalmanna",Malappuram,Perinthalmanna,"1,5,10,11,37,39",Co-Education,"1,2,3,4",,,,
+11015,"GOVT HSS,THIRUVALI,MALAPPURAM 
+Pin: 676123 
+Phone No: 04832720820 
+Email ID: principalghss11015@gmail.com",Government,"Thiruvali
+Nilambur",Vandoor,Wandoor,"1,10,11,36,39",Co-Education,"1,2,3",,,,
+11016,"GOVT HSS,PULAMANTHOLE,MALAPPURAM 
+Pin: 679323 
+Phone No: 04933269327 
+Email ID: pplpml@yahoo.in",Government,"Pulamanthole
+Perinthalmanna",Malappuram,Perinthalmanna,"1,11,31,39",Co-Education,"1,3,4",,,,
+11017,"GOVT HSS, POOKKOTTUMPADAM, MALAPPURAM 
+Pin: 679332 
+Phone No: 04931260865 
+Email ID: ghss11017@gmail.com",Government,"Amarampalam
+Nilambur",Vandoor,Nilambur,"1,5,11,38",Co-Education,"1,3,4",,,,
+11018,"GOVT HSS, MARANCHERY, MALAPPURAM 
+Pin: 679581 
+Phone No: 04942676919 
+Email ID: ghssmaranchery01@gmail.com",Government,"Maranchery
+Ponnani",Tirur,Ponnani,"1,11,37,38",Co-Education,"1,2,3",,,,
+11019,"GOVT HSS,AREACODE,MALAPPURAM 
+Pin: 673639 
+Phone No: 04832851344 
+Email ID: principalghssard@gmail.com",Government,"Areekkodu
+Eranad",Vandoor,Eranad,"1,11,39,44",Co-Education,"1,2,3",,,,
+11020,"GOVT MODEL HSS,CALICUT UNIVERSITY,MALAPPURAM 
+Pin: 673635 
+Phone No: 04942404661 
+Email ID: gmhsscucampus@gmail.com",Government,"Thenhippalam
+Thiroorangadi",Tirurangadi,Vallikkunnu,"1,5,10,11,39",Co-Education,"1,2,3",,,,
+11021,"GOVT HSS, EDAPPAL, MALAPPURAM 
+Pin: 679576 
+Phone No: 04942683525 
+Email ID: 11021principal@gmail.com",Government,"Vattamkulam
+Ponnani",Tirur,Thavanur,"1,11,36,39",Co-Education,"1,2,3",,,,
+11022,"GOVT HSS,OTHUKKUNGAL,MALAPPURAM 
+Pin: 676528 
+Phone No: 04832839492 
+Email ID: oklghss@gmail.com",Government,"Othukkungal
+Thiroorangadi",Tirurangadi,Vengara,"1,11,38,39",Co-Education,"1,3,6",,,,
+11023,"GOVT HSS,KOTTAPPURAM,MALAPPURAM 
+Pin: 673637 
+Phone No: 04832712681 
+Email ID: ghss11023@gmail.com",Government,"Pulikkal
+Kondotty",Malappuram,Kondotty,"1,11,38,39",Co-Education,"1,2,3,6",,,,
+11024,"GOVT HSS,MANKADA,MALAPPURAM 
+Pin: 679324 
+Phone No: 04933236848 
+Email ID: ghssmankada11024@gmail.com",Government,"Mankada
+Perinthalmanna",Malappuram,Mankada,"1,11,36,39",Co-Education,"1,2,3,4",,,,
+11025,"GOVT HSS,KUZHIMANNA,MALAPPURAM 
+Pin: 673641 
+Phone No: 04832754850 
+Email ID: ghsskuzhimanna11025@gmail.com",Government,"Kuzhimanna
+Kondotty",Malappuram,Eranad,"1,10,11,38,39",Co-Education,"1,3,6",,,,
+11026,"GOVT GIRLS HSS,MANJERY,MALAPPURAM 
+Pin: 676121 
+Phone No: 04832762244 
+Email ID: gghssmanjeri11026@gmail.com",Government,"Manchery(M)
+Eranad",Malappuram,Manjeri,"1,11,39",Co-Education,"1,2,3,6",,,,
+11027,"GOVT HSS, KARUVARAKUNDU, MALAPPURAM 
+Pin: 676523 
+Phone No: 04931280523 
+Email ID: ghsskvk11027@gmail.com",Government,"Karuvarakundu
+Nilambur",Vandoor,Wandoor,"1,11,36",Co-Education,"1,2,3",,,,
+11028,"GOVT HSS, POOKKOTTOOR, MALAPPURAM 
+Pin: 676517 
+Phone No: 9495324531 
+Email ID: ghsspktr@gmail.com",Government,"Pookkottoor
+Eranad",Malappuram,Malappuram,"1,10,11,38,39",Co-Education,"1,2,3,6",,,,
+11029,"GOVT HSS,ANAMANGADU,MALAPPURAM 
+Pin: 679357 
+Phone No: 9526739135 
+Email ID: 11029ghssanamangad@gmail.com",Government,"Alipparampu
+Perinthalmanna",Malappuram,Perinthalmanna,"1,10,36,39",Co-Education,"1,2,3,6",,,,
+11030,"GOVT MANAVEDAN HSS, NILAMBUR,MALAPPURAM 
+Pin: 679329 
+Phone No: 04931223140 
+Email ID: manavedan11030@gmail.com",Government,"Nilamboor(M)
+Nilambur",Vandoor,Nilambur,"1,10,11,38",Co-Education,"1,2,3,4",,,,
+11031,"GOVT HSS,PANG,MALAPPURAM 
+Pin: 679338 
+Phone No: 04933-244492 
+Email ID: principalghsspang@gmail.com",Government,"Kuruva
+Perinthalmanna",Malappuram,Mankada,"1,11,20,36,39",Co-Education,"1,2,3",,,,
+11032,"GOVT HSS,KATTILANGADI, TANUR ,MALAPPURAM 
+Pin: 676302 
+Phone No: 04942440615 
+Email ID: kattilangadischool@gmail.com",Government,"Thanoor(M)
+Thirur",Tirurangadi,Tanur,"1,11,38,39",Co-Education,"1,2,3",,,,
+11033,"GOVT HSS,KADANCHERY,MALAPPURAM 
+Pin: 679582 
+Phone No: 04942687603 
+Email ID: principalghsskadanchery@gmail.com",Government,"Kalady
+Ponnani",Tirur,Thavanur,"1,12,15,38",Co-Education,"1,2,3",,,,
+11034,"GOVT HSS,KUTTIPURAM,MALAPPURAM 
+Pin: 679571 
+Phone No: 04942607888 
+Email ID: ghss11034@gmail.com",Government,"Kuttippuram
+Thirur",Tirur,Kottakkal,"1,5,11,12,39",Co-Education,"1,2,3",,,,
+11035,"PCN GHSS, MOOKKUTHALA, MALAPPURAM 
+Pin: 679574 
+Phone No: 04942651101 
+Email ID: pcnghsschool@gmail.com",Government,"Nannammukku
+Ponnani",Tirur,Ponnani,"1,11,15,39",Co-Education,"1,2,3",,,,
+11036,"GOVT HSS,VETTATHUR,MALAPPURAM 
+Pin: 679326 
+Phone No: 9495093148 
+Email ID: ghssvtr11036@gmail.com",Government,"Vettathoor
+Perinthalmanna",Vandoor,Perinthalmanna,"1,10,11,38,39",Co-Education,"1,2,3",,,,
+11120,"GOVT. HSS, CHERIYAMUNDAM, MALAPPURAM 
+Pin: 676103 
+Phone No: 04942589675 
+Email ID: ghsscherry@gmail.com",Government,"Cheriyamundam
+Thirur",Tirurangadi,Tanur,"1,11,38",Co-Education,"1,3",,,,
+11121,"GOVT. HSS, MALAPPURAM 
+Pin: 676519 
+Phone No: 04832731542 
+Email ID: principalgbhssmpm@gmail.com",Government,"Malappuram(M)
+Eranad",Malappuram,Malappuram,"1,10,11,34,39",Co-Education,"1,3,6",,,,
+11122,"GOVT. HSS, IRUMBUZHI, MALAPPURAM 
+Pin: 676509 
+Phone No: 04832730734 
+Email ID: ghssirumbuzhy@gmail.com",Government,"Anakkayam
+Eranad",Malappuram,Malappuram,"1,11,16,39",Co-Education,"1,3,6",,,,
+11123,"GOVT. HSS, PATTIKKAD, MALAPPURAM 
+Pin: 679325 
+Phone No: 04933235723 
+Email ID: ghsspatikad@gmail.com",Government,"Keezhattoor
+Perinthalmanna",Vandoor,Manjeri,"1,11,39",Co-Education,"1,3,6",,,,
+11124,"GOVT. GIRLS HSS, PERINTHALMANNA, MALAPPURAM 
+Pin: 679322 
+Phone No: 9495162582 
+Email ID: gghsspmna@gmail.com",Government,"Perunthalmanna(M)
+Perinthalmanna",Malappuram,Perinthalmanna,"1,5,11,39",Girls,"1,2,3",,,,
+11125,"GOVT. HSS, NIRAMARUTHOOR, MALAPPURAM 
+Pin: 676109 
+Phone No: 04942420017 
+Email ID: ghss11125@gmail.com",Government,"Niramaruthoor
+Thirur",Tirurangadi,Tanur,"1,5,11,38,39",Co-Education,"1,3,6",,,,
+11126,"GOVT. HSS, CHETTIYANKINAR, MALAPPURAM 
+Pin: 676508 
+Phone No: 04942489128 
+Email ID: ghsschettiyankiner@gmail.com",Government,"Perumannaklari
+Thirur",Tirurangadi,Tirurangadi,"1,5,11,39",Co-Education,"1,2,3",,,,
+11127,"GOVT. HSS, KADUNGAPURAM, PUZHAKKATTIRI, MALAPPURAM 
+Pin: 679321 
+Phone No: 04933256126 
+Email ID: ghsskadungapuram@gmail.com",Government,"Puzhakkattiri
+Perinthalmanna",Malappuram,Mankada,"1,11,39",Co-Education,"1,3,6",,,,
+11128,"GOVT. SEETHI HAJI MEMORIAL HSS, EDAVANNA, MALAPPURAM 
+Pin: 676541 
+Phone No: 04832704200 
+Email ID: gshmhss.edvmpm@gmail.com",Government,"Edavanna
+Eranad",Malappuram,Eranad,"1,5,38",Co-Education,"1,3",,,,
+11129,"GOVT. HSS, VELIAMCODE, MALAPPURAM 
+Pin: 679579 
+Phone No: 04942672783 
+Email ID: principal11129@gmail.com",Government,"Veliyamkodu
+Ponnani",Tirur,Ponnani,"1,11,38",Co-Education,"1,3",,,,
+11130,"GOVT. VHSS, OMANNOOR, CHEEKODE, MALAPPURAM 
+Pin: 673645 
+Phone No: 04832725650 
+Email ID: gvhss11130omanur@gmail.com",Government,"Cheekkodu
+Kondotty",Malappuram,Kondotty,"1,11,39",Co-Education,"1,3,6",,,,
+11131,"GOVT. VHSS, KIZHUPARAMBA, MALAPPURAM 
+Pin: 673639 
+Phone No: 04832858983 
+Email ID: ghss11131@gmail.com",Government,"Keezhuparambu
+Eranad",Vandoor,Eranad,"1,11,38,39",Co-Education,"1,3",,,,
+11132,"GOVT. VHSS, KONDOTTY, MALAPPURAM 
+Pin: 673638 
+Phone No: 04832712247 
+Email ID: gvhsskondottymlp@gmail.com",Government,"Kondotti(M)
+Kondotty",Malappuram,Kondotty,"1,11,12,36,38",Co-Education,"1,3,6",,,,
+11133,"GOVT. VHSS, PULLANNOOR, VALLUVAMBRAM, MALAPPURAM 
+Pin: 673642 
+Phone No: 04832773825 
+Email ID: gvhsspullanur@gmail.com",Government,"Pookkottoor
+Eranad",Malappuram,Malappuram,"1,25,39",Co-Education,"1,3,6",,,,
+11134,"GOVT. HSS, PERUVALLUR, MALAPPURAM 
+Pin: 673638 
+Phone No: 0494-2435999 
+Email ID: ghssperuvallur@gmail.com",Government,"Peruvalloor
+Thiroorangadi",Tirurangadi,Vallikkunnu,"1,5,11,34,35,36,39",Co-Education,"1,2,3",,,,
+11135,"GOVT. HSS, PURATHOOR, MALAPPURAM 
+Pin: 676102 
+Phone No: 9745803532 
+Email ID: ghsspurathoor@gmail.com",Government,"Purathoor
+Thirur",Tirur,Thavanur,"1,11,38,39",Co-Education,"1,3",,,,
+11136,"GOVT. HSS, EZHUR, MALAPPURAM 
+Pin: 676101 
+Phone No: 04942425151 
+Email ID: govthssezhur@gmail.com",Government,"Tirur(M)
+Thirur",Tirur,Tirur,"1,5,11,38",Co-Education,"1,3",,,,
+11137,"GOVT. HSS, EDAKKARA, NILAMBOOR, MALAPPURAM 
+Pin: 679331 
+Phone No: 04931275395 
+Email ID: ghssedakkara@yahoo.in",Government,"Edakkara
+Nilambur",Vandoor,Nilambur,"1,11,39,44",Co-Education,"1,3",,,,
+11138,"GOVT. HSS, ALIPARAMBA, PERINTHALMANNA, MALAPPURAM 
+Pin: 679357 
+Phone No: 9495228488 
+Email ID: ghssaliparambamlp11138@gmail.com",Government,"Alipparampu
+Perinthalmanna",Malappuram,Perinthalmanna,"1,11,30,37,39",Co-Education,"1,3,4",,,,
+11139,"GOVT. HSS, KAVANUR, ELAYOOR, MALAPPURAM 
+Pin: 673639 
+Phone No: 04832796850 
+Email ID: ghsskavanur@gmail.com",Government,"Kavannoor
+Eranad",Vandoor,Eranad,"1,12,38",Co-Education,"1,3",,,,
+11140,"GHSS, NELLIKUTH, MANJERI, MALAPPURAM 
+Pin: 676122 
+Phone No: 8547203922 
+Email ID: principal11140@gmail.com",Government,"Manchery(M)
+Eranad",Malappuram,Manjeri,"1,11,38",Co-Education,"1,3,6",,,,
+11141,"GOVT. VHSS, ARIMBRA, MALAPPURAM 
+Pin: 673638 
+Phone No: 04832771360 
+Email ID: principalghssarimbra@gmail.com",Government,"Morayoor
+Kondotty",Malappuram,Malappuram,"1,11,38",Co-Education,"1,3,6",,,,
+11142,"GOVT. GIRLS HSS, B.P.ANGADI, MALAPPURAM 
+Pin: 676102 
+Phone No: 04942430240 
+Email ID: girlshighersecondarytirur@gmail.com",Government,"Thalakkadu
+Thirur",Tirur,Tirur,"1,5,11,38,39",Girls,"1,2,3",,,,
+11143,"GVHSS, PARAVANNA, MALAPPURAM 
+Pin: 676502 
+Phone No: 04942632005 
+Email ID: paravanna.gvhss@gmail.com",Government,"Vettam
+Thirur",Tirur,Tirur,"1,11,38",Co-Education,"1,3",,,,
+11144,"GOVT. HSS, THADATHILPARAMBA, AROOR, OLAVATTUR (P O) MALAPPURAM ;673638 
+Pin: 673638 
+Phone No: 04832833225 
+Email ID: ghssthadathil@gmail.com",Government,"Pulikkal
+Kondotty",Malappuram,Kondotty,"1,11,31,39",Co-Education,"1,3,6",,,,
+11145,"GOVT. GIRLS HSS, WANDOOR, MALAPPURAM 
+Pin: 679328 
+Phone No: 04931245753 
+Email ID: gghsswdr@gmail.com",Government,"Wandoor
+Nilambur",Vandoor,Wandoor,"1,5,11,20,39",Girls,"1,3",,,,
+11146,"GOVT. HSS, PORUR, MALAPPURAM 
+Pin: 679328 
+Phone No: 04931248150 
+Email ID: ghssporurmlpm@gmail.com",Government,"Poroor
+Nilambur",Vandoor,Wandoor,"1,11,38",Co-Education,"1,3",,,,
+11147,"GOVT. HSS, TUVVUR, MALAPPURAM 
+Pin: 679327 
+Phone No: 04931284117 
+Email ID: principalghsstuvvur@gmail.com",Government,"Thuvvoor
+Nilambur",Vandoor,Wandoor,"1,5,11,38,39",Co-Education,"1,3",,,,
+11148,"GOVT. HSS, PALAPPETTY, MALAPPURAM 
+Pin: 679579 
+Phone No: 04942678543 
+Email ID: ghssplty11148@gmail.com",Government,"Perumpadappu
+Ponnani",Tirur,Ponnani,"1,16,38,39",Co-Education,"1,3",,,,
+11149,"GOVT. HSS, MANKADA, PALLIPPURAM, MALAPPURAM 
+Pin: 679324 
+Phone No: 04933241700 
+Email ID: mankadapallippuramghss@gmail.com",Government,"Koottilangadi
+Perinthalmanna",Malappuram,Mankada,"1,5,11,31,38,39",Co-Education,"1,3,6",,,,
+11150,"GOVT. VHSS,KALPAKANCHERRY, MALAPPURAM 
+Pin: 676551 
+Phone No: 04942543112 
+Email ID: hssgvhssklpy@gmail.com",Government,"Kalpakamchery
+Thirur",Tirur,Tirur,"1,11,35,39",Co-Education,"1,3",,,,
+11151,"GOVT. HSS, ERANHIMANGAD, MALAPPURAM 
+Pin: 679329 
+Phone No: 04931206528 
+Email ID: principal.ghsseran@gmail.com",Government,"Chaliyar
+Nilambur",Vandoor,Eranad,"1,11,36,39",Co-Education,"1,3",,,,
+11152,"GOVT. HSS, IRIMBILIYAM, MALAPPURAM 
+Pin: 676552 
+Phone No: 6282492610 
+Email ID: principal11152@gmail.com",Government,"Irumpiliyam
+Thirur",Tirur,Kottakkal,"1,5,11,34,38,39",Co-Education,"1,2,3",,,,
+11153,"GOVT. VHSS, MAMPAD, MALAPPURAM 
+Pin: 676542 
+Phone No: 04931200080 
+Email ID: ghssmpd@gmail.com",Government,"Mampadu
+Nilambur",Vandoor,Wandoor,"1,11,35,38",Co-Education,"1,3",,,,
+11154,"GOVT. HSS, MATTUMMAL, ATHAVANAD, MALAPPURAM 
+Pin: 676301 
+Phone No: 04942572002 
+Email ID: ghss.athavanad@gmail.com",Government,"Athavanad
+Thirur",Tirur,Tirur,"1,5,11,38,39",Co-Education,"1,2,3",,,,
+11155,"GOVT. VHSS, VENGARA, MALAPPURAM 
+Pin: 676304 
+Phone No: 04942450525 
+Email ID: gbhssvengara@gmail.com",Government,"Oorakam
+Thiroorangadi",Tirurangadi,Vengara,"1,11,38,39,44",Co-Education,"1,3,6",,,,
+11156,"GOVT. MODEL VOCATIONAL HIGHER SECONDARY SCHOOL, VENGARA TOWN, MALAPPURAM 
+Pin: 676304 
+Phone No: 04942451977 
+Email ID: gghssv11156@gmail.com",Government,"Vengara
+Thiroorangadi",Tirurangadi,Vengara,"1,10,39",Co-Education,"1,3,6",,,,
+11157,"GOVT. HSS, VANIYAMBALAM, MALAPPURAM 
+Pin: 679339 
+Phone No: 04931235470 
+Email ID: ghssvaniyambalam@gmail.com",Government,"Wandoor
+Nilambur",Vandoor,Wandoor,"1,20,39",Co-Education,"1,3",,,,
+11158,"GOVT. HSS, KARAKUNNU, MALAPPURAM 
+Pin: 676123 
+Phone No: 04832841347 
+Email ID: principal11158@gmail.com",Government,"Thrikkalangod
+Eranad",Malappuram,Manjeri,"1,11,39",Co-Education,"1,3,6",,,,
+11159,"GOVT. VHSS, MAKKARAPARAMBA, MALAPPURAM 
+Pin: 676507 
+Phone No: 04933287378 
+Email ID: principalmkba@gmail.com",Government,"Makkarapparampu
+Perinthalmanna",Malappuram,Mankada,"1,11,38",Co-Education,"1,2,3,6",,,,
+11160,"GOVT. HSS, PUTHUPARAMBA, MALAPPURAM 
+Pin: 676501 
+Phone No: 04832751598 
+Email ID: principalputhu@gmail.com",Government,"Edarikkodu
+Thiroorangadi",Tirurangadi,Tirurangadi,"1,11,39",Co-Education,"1,3,6",,,,
+11161,"GOVT. HSS, CHELARI, MALAPPURAM 
+Pin: 673636 
+Phone No: 0494-2404742 
+Email ID: ghsschelari11161@gmail.com",Government,"Thenhippalam
+Thiroorangadi",Tirurangadi,Vallikkunnu,"1,38,39,44",Co-Education,"1,2,3",,,,
+11162,"GOVT. HSS, PERASSANNOOR, MALAPPURAM 
+Pin: 679571 
+Phone No: 0494-2607994 
+Email ID: ghss11162@gmail.com",Government,"Kuttippuram
+Thirur",Tirur,Kottakkal,"1,11,38,39",Co-Education,"1,3",,,,
+11163,"GOVT. REGIONAL FISHERIES TECHNICAL VHSS, THANUR, M 
+Pin: 676302 
+Phone No: 0494-2443133 
+Email ID: grfthsstanur@gmail.com",Government,"Thanoor(M)
+Thirur",Tirurangadi,Tanur,"1,11,16,38,39",Co-Education,"1,2",,,,
+11164,"GOVT. HSS, THRIKKAV, PONNANI, MALAPPURAM 
+Pin: 679577 
+Phone No: 04942665560 
+Email ID: ghsstkv@gmail.com",Government,"Ponnani(M)
+Ponnani",Tirur,Ponnani,"1,11,12,39",Co-Education,"1,3",,,,
+11165,"KELAPPAN MEMORIAL GOVT. VHSS, THAVANNOOR, MALAPPUR 
+Pin: 679573 
+Phone No: 0494-2687310 
+Email ID: kmghsstavanur@gmail.com",Government,"Thavannoor
+Ponnani",Tirur,Thavanur,"1,11,14,39",Co-Education,"1,3",,,,
+11235,"Govt. Higher Secondary School, Muthuvallur 
+Pin: 673638 
+Phone No: 04832714428 
+Email ID: ghssmuthuvalloor@gmail.com",Government,"Muthuvalloor
+Kondotty",Malappuram,Kondotty,"34,36,38",Co-Education,"1,3",,,,
+11238,"Govt.HSS Ponmundam North 
+Pin: 676106 
+Phone No: 04942186593 
+Email ID: ghsspnm@gmail.com",Government,"Ponmundam
+Thirur",Tirurangadi,Tanur,"1,11,38",Co-Education,"1,2",,,,
+11239,"Govt. HSS Chullikode, KUZHIMANNA , MALAPPURAM 
+Pin: 673641 
+Phone No: 04832757030 
+Email ID: ghsschullikode@gmail.com",Government,"Muthuvalloor
+Kondotty",Malappuram,Kondotty,"1,11,38",Co-Education,"1,3",,,,
+11240,"IGMR HSS, Nilambur 
+Pin: 679329 
+Phone No: 04931224194 
+Email ID: igmmrhss@gmail.com",Residential,"Nilamboor(M)
+Nilambur",Vandoor,Nilambur,39,Co-Education,1,,,,
+10001,"GOVT. GANAPATH GIRLS HSS,CHALAPPURAM,KOZHIKKODE 
+Pin: 673002 
+Phone No: 04952306948 
+Email ID: chalappuramggghss@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode south,"1,10,34,39",Girls,"1,2",,,,
+10002,"GOVT HSS, EAST HILL, KOZHIKKODE 
+Pin: 673005 
+Phone No: 0495-2380382 
+Email ID: ghss.easthill@yahoo.in",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode north,"1,11",Co-Education,"1,2,4",,,,
+10003,"GOVT HSS, KODUVALLY, KOZHIKKODE 
+Pin: 673572 
+Phone No: 04952214999 
+Email ID: ghsskoduvally@yahoo.com",Government,"Koduvally(M)
+Thamarassery",Thamarassery,Koduvally,"1,9,10,35,36,39",Co-Education,"1,2,3,6",,,,
+10004,"GOVT HSS,KOKKALLUR,KOZHIKKODE 
+Pin: 673612 
+Phone No: 04962705337 
+Email ID: kokkallurghss@gmail.com",Government,"Balusserry
+Koyilandi",Thamarassery,Balusseri,"1,11,37,39",Co-Education,"1,2",,,,
+10005,"GOVT GIRLS HSS, KOYILANDY, KOZHIKKODE 
+Pin: 673305 
+Phone No: 04962621514 
+Email ID: gghsskoyilandy@gmail.com",Government,"Koyilandi(M)
+Koyilandi",Vadakara,Quilandy,"1,10,36",Co-Education,"1,2",,,,
+10006,"GOVT MODEL HSS,KOZHIKKODE,KOZHIKKODE 
+Pin: 673001 
+Phone No: 0495-2385850 
+Email ID: govtmodelhss10006@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode north,"1,5,10,39",Co-Education,"1,2,4",,,,
+10007,"GOVT HSS, KUTTIADY, KOZHIKKODE 
+Pin: 673508 
+Phone No: 04962598634 
+Email ID: ghssktdy@gmail.com",Government,"Kuttiyadi
+Vadakara",Vadakara,Kuttiadi,"1,10,37,39",Co-Education,"1,2,3",,,,
+10008,"GOVT VHSS, MADAPPALLY, KOZHIKKODE 
+Pin: 673102 
+Phone No: 04962521240 
+Email ID: gvhssmadappally@gmail.com",Government,"Onchiyam
+Vadakara",Vadakara,Vadakara,"1,5,10,39",Co-Education,"1,2",,,,
+10009,"GOVT HSS, MAVOOR, KOZHIKKODE, KANNIPARAMBA P.O. 
+Pin: 673661 
+Phone No: 04952884855 
+Email ID: govthssmavoor@gmail.com",Government,"Mavoor
+Kozhikkode",Kozhikode,Kunnamangalam,"1,10,16,36",Co-Education,"1,2,3",,,,
+10010,"GOVT VHSS,MEPPAYUR,KOZHIKKODE 
+Pin: 673524 
+Phone No: 04962998983 
+Email ID: 10010gvhssm@gmail.com",Government,"Meppayur
+Koyilandi",Vadakara,Perambra,"1,10,31,36",Co-Education,"1,2",,,,
+10011,"GOVT HSS, KAYANNA, MATTAMODE P.O. , KOZHIKKODE 
+Pin: 673527 
+Phone No: 04962659277 
+Email ID: principalkayanna10011@gmail.com",Government,"Kayanna
+Koyilandi",Thamarassery,Perambra,"1,10,36",Co-Education,"1,2",,,,
+10012,"GOVT JNM HSS,PUTHUPPANAM,KOZHIKKODE 
+Pin: 673105 
+Phone No: 04962515234 
+Email ID: govtjnmhss@gmail.com",Government,"Vatakara(M)
+Vadakara",Vadakara,Vadakara,"1,5,10,36,39",Co-Education,"1,2",,,,
+10013,"GOVT SANSKRIT HSS, MEPPAYIL, VADAKARA 
+Pin: 673104 
+Phone No: 04962529187 
+Email ID: sanskrits28@gmail.com",Government,"Vatakara(M)
+Vadakara",Vadakara,Vadakara,"1,28,39",Co-Education,"1,2",,,,
+10014,"GOVT HSS,VALAYAM,KOZHIKKODE 
+Pin: 673517 
+Phone No: 04962461017 
+Email ID: ghssvalayam10014@gmail.com",Government,"Valayam
+Vadakara",Vadakara,Nadapuram,"1,10,34",Co-Education,"1,2,3",,,,
+10015,"GOVT HSS, VADAKARA, PUTHUR PO, NUT STREET, KOZHIKKODE 
+Pin: 673104 
+Phone No: 0496-2517250 
+Email ID: ghssvatakara1@yahoo.co.in",Government,"Vatakara(M)
+Vadakara",Vadakara,Vadakara,"1,5,34,39",Co-Education,"1,2",,,,
+10016,"GOVT HSS, AZHIYOOR, KOZHIKKODE 
+Pin: 673309 
+Phone No: 9495412464 
+Email ID: ghssazhiyur2010@gmail.com",Government,"Azhiyur
+Vadakara",Vadakara,Vadakara,"1,11",Co-Education,"1,2,3",,,,
+10017,"GOVT. MOPLA HSS,KOYILANDY,KOZHIKKODE 
+Pin: 673620 
+Phone No: 0496-2621733 
+Email ID: gmhsskoyilandi@gmail.com",Government,"Koyilandi(M)
+Koyilandi",Vadakara,Quilandy,"1,39",Co-Education,"1,2,3",,,,
+10018,"GOVT HSS,POONUR,KOZHIKKODE 
+Pin: 673574 
+Phone No: 04962647315 
+Email ID: ghsspoonoorclt@gmail.com",Government,"Unnikulam
+Thamarassery",Thamarassery,Balusseri,"1,11,39",Co-Education,"1,2,3,6",,,,
+10019,"GOVT HSS. MEDICAL COLLEGE CAMPUS, CHEVAYOOR.P.O, CLT 17, KOZHIKODE 
+Pin: 673017 
+Phone No: 04952352900 
+Email ID: ghssmcc@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode south,"1,34,37,39",Co-Education,"1,2",,,,
+10020,"GOVT HSS,BEYPORE,KOZHIKKODE 
+Pin: 673015 
+Phone No: 04952416010 
+Email ID: ghssbeypore32@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Beypore,"1,11,39",Co-Education,"1,2,3",,,,
+10021,"REC GOVT HSS,CHATHAMANGALAM,KOZHIKKODE 
+Pin: 673601 
+Phone No: 04952288240 
+Email ID: recghsskkd@gmail.com",Government,"Chathamangalam
+Kozhikkode",Thamarassery,Kunnamangalam,"1,11,39",Co-Education,"1,2,3,4",,,,
+10022,"GOVT HSS,KUTTIKKATTUR,KOZHIKKODE 
+Pin: 673008 
+Phone No: 04952355771 
+Email ID: ghsskktr@gmail.com",Government,"Peruvayal
+Kozhikkode",Kozhikode,Kunnamangalam,"1,10,18,39",Co-Education,"1,2,3",,,,
+10023,"GOVT VHSS,PAYYOLI,KOZHIKKODE 
+Pin: 673529 
+Phone No: 04962605156 
+Email ID: gvhsspayyoli10023@gmail.com",Government,"Thikkodi
+Koyilandi",Vadakara,Quilandy,"1,5,11,39",Co-Education,"1,2",,,,
+10024,"GOVT HSS,KALLACHI,KOZHIKKODE 
+Pin: 673506 
+Phone No: 04962556456 
+Email ID: principal10024@gmail.com",Government,"Nadapuram
+Vadakara",Vadakara,Nadapuram,"1,11,39",Co-Education,"1,2,3",,,,
+10025,"GOVT GIRLS HSS, NADAKKAVU, KOZHIKKODE 
+Pin: 673011 
+Phone No: 04952367666 
+Email ID: ghssnadakkaveprincipal@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode north,"1,5,36,37",Girls,"1,2",,,,
+10026,"GOVT GHSS,BALUSSERY,KOZHIKKODE 
+Pin: 673612 
+Phone No: 04962640130 
+Email ID: principalgghssbalussery@gmail.com",Government,"Balusserry
+Koyilandi",Thamarassery,Balusseri,"1,11",Co-Education,"1,2",,,,
+10027,"GOVT HSS,KOLATHUR,KOZHIKKODE 
+Pin: 673315 
+Phone No: 9745920915 
+Email ID: ghsskltr@gmail.com",Government,"Nanminda
+Kozhikkode",Thamarassery,Elathur,"1,11,36",Co-Education,"1,2",,,,
+10028,"GOVT HSS, CHORODE, KOZHIKKODE, KURIKKILAD P.O. 
+Pin: 673104 
+Phone No: 9447754792 
+Email ID: hitcchorod9@gmail.com",Government,"Cherode
+Vadakara",Vadakara,Vadakara,"1,5,11,36",Co-Education,"1,2",,,,
+10029,"KKM GOVT HSS, ORKATTERI, ERAMALA PO, KOZHIKKODE 
+Pin: 673501 
+Phone No: 04962209101 
+Email ID: kkmghss@gmail.com",Government,"Eramala
+Vadakara",Vadakara,Vadakara,"1,15,39",Co-Education,"1,2",,,,
+10030,"GOVT HSS, VELLIYODE, KODIYURA , KOZHIKKODE 
+Pin: 673506 
+Phone No: 04962562928 
+Email ID: velliyodeprincipal10030@gmail.com",Government,"Vanimal
+Vadakara",Vadakara,Nadapuram,"1,10,11,38,39",Co-Education,"1,2,3",,,,
+10093,"GOVT. VHSS, KOYILANDY, KOZHIKODE 
+Pin: 673305 
+Phone No: 0496-2624363 
+Email ID: gbhssk@ymail.com",Government,"Koyilandi(M)
+Koyilandi",Vadakara,Quilandy,"1,34,39",Co-Education,"1,2",,,,
+10094,"GOVT. HSS, PUTHUPPADY, KOZHIKODE 
+Pin: 673586 
+Phone No: 9747959230 
+Email ID: principal10094@gmail.com",Government,"Puthuppady
+Thamarassery",Thamarassery,Thiruvambady,"1,16,38,39,41",Co-Education,"1,3",,,,
+10095,"GOVT. HSS, THAMARASSERY, KOZHIKODE 
+Pin: 673573 
+Phone No: 04952224212 
+Email ID: tmy10095@gmail.com",Government,"Thamarasserry
+Thamarassery",Thamarassery,Koduvally,"1,11,37",Co-Education,"1,2,3,6",,,,
+10096,"GOVT. GIRLS HSS, MADAPPALLY, KOZHIKODE 
+Pin: 673102 
+Phone No: 9947155060 
+Email ID: gghssm@gmail.com",Government,"Onchiyam
+Vadakara",Vadakara,Vadakara,"1,5,10,36",Co-Education,"1,2",,,,
+10097,"GOVT. HSS, AZCHAVATTOM, KOZHIKODE 
+Pin: 673007 
+Phone No: 0495-2332026 
+Email ID: 10097ghssavtm@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode south,"1,34,38",Co-Education,"1,2",,,,
+10098,"GOVT. VHSS, KUTTICHIRA, KOZHIKODE 
+Pin: 673001 
+Phone No: 0495-2301302 
+Email ID: ghsskuttichira@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode south,"1,9,39",Co-Education,"1,2,3",,,,
+10099,"GOVT. HSS, NARIKUNI, KOZHIKODE 
+Pin: 673585 
+Phone No: 04952247393 
+Email ID: narikunighss@gmail.com",Government,"Narikuni
+Thamarassery",Thamarassery,Koduvally,"1,34,38",Co-Education,"1,2,3",,,,
+10100,"GOVT. HSS, PAYAMBRA, KUNNAMANGALAM, KOZHIKODE 
+Pin: 673571 
+Phone No: 04952811800 
+Email ID: principalpayambra@gmail.com",Government,"Kuruvatur
+Kozhikkode",Thamarassery,Elathur,"1,11,38",Co-Education,"1,2",,,,
+10101,"GOVT. HSS, KARUVAMPOYIL, KOZHIKODE 
+Pin: 673572 
+Phone No: 04952210660 
+Email ID: ghsskaruvanpoyil@gmail.com",Government,"Koduvally(M)
+Thamarassery",Thamarassery,Koduvally,"1,5,11,39",Co-Education,"1,2,3,6",,,,
+10102,"GOVT. HSS, KAKKODY, MAKKODA P.O., KOZHIKODE 
+Pin: 673611 
+Phone No: 04952265759 
+Email ID: govthsskakkodi@gmail.com",Government,"Kakkodi
+Kozhikkode",Kozhikode,Elathur,"1,37",Co-Education,"1,2",,,,
+10103,"GOVT. HSS, PANNUR, KOZHIKODE 
+Pin: 673572 
+Phone No: 04952211050 
+Email ID: pannurghss@gmail.com",Government,"Kizhakkoth
+Thamarassery",Thamarassery,Koduvally,"1,15,36,46",Co-Education,"1,2,3",,,,
+10104,"GOVT. HSS, SIVAPURAM, KOZHIKODE 
+Pin: 673612 
+Phone No: 04962640120 
+Email ID: ghssprincipal@gmail.com",Government,"Unnikulam
+Thamarassery",Thamarassery,Balusseri,"1,5,11,37,39",Co-Education,"1,2,3",,,,
+10105,"GOVT. ACHUTHAN GIRLS HSS, CALICUT 
+Pin: 673002 
+Phone No: 04952304021 
+Email ID: gaghss2011@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode south,"1,35,38",Girls,"1,2",,,,
+10106,"GOVT. GANAPAT HSS, KALLAI, KOZHIKODE 
+Pin: 673003 
+Phone No: 04952326292 
+Email ID: gghsskallai10106@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode south,"1,34,38",Co-Education,"1,2,3",,,,
+10107,"GOVT. HSS, NGO QUARTERS, MARIKKUNNU, KOZHIKODE 
+Pin: 673012 
+Phone No: 04952376170 
+Email ID: principalngoghss@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode north,"1,5,34,37",Co-Education,"1,2,3",,,,
+10108,"GOVT. VHSS, ATHOLI, KOZHIKODE 
+Pin: 673315 
+Phone No: 04962672362 
+Email ID: highsecatholi@gmail.com",Government,"Atholi
+Koyilandi",Vadakara,Balusseri,"1,5,10,36",Co-Education,"1,2",,,,
+10109,"GOVT. HSS, NEELESWARAM , KOZHIKODE 
+Pin: 673582 
+Phone No: 04952295228 
+Email ID: ghss10109@gmail.com",Government,"Mukkam(M)
+Kozhikkode",Thamarassery,Thiruvambady,"1,11,39",Co-Education,"1,2,3",,,,
+10110,"GOVT. HSS, PERINGOLAM, KUNNAMANGALAM, KOZHIKODE 
+Pin: 673571 
+Phone No: 04952805245 
+Email ID: principal10110@gmail.com",Government,"Peruvayal
+Kozhikkode",Kozhikode,Kunnamangalam,"1,15,38",Co-Education,"1,2,3",,,,
+10111,"GOVT. FISHERIES HSS, PUTHIYAPPA, PUTHIYANGADI 
+Pin: 673021 
+Phone No: 04952461666 
+Email ID: principalgfhss@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Elathur,"11,38,39",Co-Education,"1,2",,,,
+10112,"GOVT. GANAPAT HSS, FEROKE, KOZHIKODE 
+Pin: 673631 
+Phone No: 04952481063 
+Email ID: ferokegghss@gmail.com",Government,"Feroke(M)
+Kozhikkode",Kozhikode,Beypore,"1,11,38",Co-Education,"1,3",,,,
+10113,"GOVT. HSS, AVALA, KUTTOTH, MEPPAYUR 
+Pin: 673524 
+Phone No: 04962765300 
+Email ID: 10113ghssavalakuttoth@gmail.com",Government,"Cheruvannur
+Koyilandi",Vadakara,Perambra,"1,5,21,37",Co-Education,"1,2",,,,
+10114,"MANIYOOR PANCHAYATH HSS, MANIYOOR, PALAYATNADA , KOZHIKODE 
+Pin: 673521 
+Phone No: 04962538367 
+Email ID: mphss10114@gmail.com",Government,"Maniyur
+Vadakara",Vadakara,Kuttiadi,"1,11,34,39",Co-Education,"1,2",,,,
+10115,"GOVT. HSS, NEDUVANNUR, KOZHIKODE 
+Pin: 673614 
+Phone No: 0496-2654330 
+Email ID: naduvannurghss@gmail.com",Government,"Naduvannur
+Koyilandi",Thamarassery,Balusseri,"1,10,36",Co-Education,"1,2,3",,,,
+10116,"GOVT. HSS, AVITTANALLUR, KOZHIKODE 
+Pin: 673614 
+Phone No: 0496-2658500 
+Email ID: ghssavitanallur@gmail.com",Government,"Kottoor
+Koyilandi",Thamarassery,Balusseri,"1,11,38,39",Co-Education,"1,2",,,,
+10117,"GOVT. HSS, CHERUVANNUR, KOLATHARA P.O., KOZHIKODE 
+Pin: 673655 
+Phone No: 04952485151 
+Email ID: ghss10117@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Beypore,"1,11,39",Co-Education,"1,3",,,,
+10134,"GHSS NAYARKUZHI, (via) NITC, NAYARKUZHI, KOZHIKODE, 
+Pin: 673601 
+Phone No: 9847791605 
+Email ID: nayarkuzhighss@gmail.com",Government,"Chathamangalam
+Kozhikkode",Thamarassery,Kunnamangalam,"1,11,39",Co-Education,"1,2,3",,,,
+10135,"GHSS PARAMBIL, PARAMBIL PO, KOZHIKODE, 
+Pin: 673012 
+Phone No: 0495-2267400 
+Email ID: ghssparambilkkd@gmail.com",Government,"Kuruvatur
+Kozhikkode",Thamarassery,Elathur,"1,17,38",Co-Education,"1,2",,,,
+10136,"GHSS, IRINGALLUR, GURUVAYOORAPPAN COLLEGE PO, KOZHIKODE, 
+Pin: 673014 
+Phone No: 04952433176 
+Email ID: ghss10136@gmail.com",Government,"Olavanna
+Kozhikkode",Kozhikode,Kunnamangalam,"1,18,39",Co-Education,"1,2",,,,
+10137,"GHSS KUNDUPARAMBU, EDAKKAD, KOZHIKODE, 
+Pin: 673005 
+Phone No: 04952392399 
+Email ID: ghssk10137@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode north,"1,24,38",Co-Education,"1,2",,,,
+10138,"GHSS KARAPPARAMBA, KARAPPARAMBA, KOZHIKODE, 
+Pin: 673010 
+Phone No: 04952385850 
+Email ID: karaprincipal@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode north,"1,12,37",Co-Education,"1,2",,,,
+10139,"S K POTTEKKATT MEMORIAL GOVT. VOCATIONAL & HIGHER SECONDARY SCHOOL,PARAYANCHERY ,PUTHIYARA P O, KOZHIKODE 
+Pin: 673004 
+Phone No: 04952742382 
+Email ID: princegbhss@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode south,"5,15,39",Co-Education,"1,2",,,,
+10140,"GOVT. GHSS, PARAYANCHERY, PUTHIYARA, KOZHIKKODE 
+Pin: 673004 
+Phone No: 04952740590 
+Email ID: govt.ghssforgirlsparayanchery@gmail.com",Government,"Kozhikkode(C)
+Kozhikkode",Kozhikode,Kozhikode north,"1,12,38",Girls,"1,2",,,,
+10178,"Sree Vasudeva Ashramam Govt HSS, Naduvathoor, Koilandi 
+Pin: 673620 
+Phone No: 04962696855 
+Email ID: svahssnaduvathur@gmail.com",Government,"Kizhariyur
+Koyilandi",Vadakara,Perambra,"1,10,39",Co-Education,"1,4",,,,
+10179,"EMS Govt. HSS Perumanna 
+Pin: 673019 
+Phone No: 04952433420 
+Email ID: emsghssperumanna14@gmail.com",Government,"Perumanna
+Kozhikkode",Kozhikode,Kunnamangalam,"1,11,39",Co-Education,"1,2",,,,
+10180,"GHSS Cheruvadi 
+Pin: 673661 
+Phone No: 04952208822 
+Email ID: ghsscheruvadi@gmail.com",Government,"Kodiyathur
+Kozhikkode",Thamarassery,Thiruvambady,"1,11,39",Co-Education,"1,3",,,,
+12001,"GOVT HSS, KANIYAMBETTA, WAYANAD 
+Pin: 673122 
+Phone No: 04936284445 
+Email ID: 12001ghss@gmail.com",Government,"Kaniyampetta
+Vythiri",Wayanad,Kalpetta,"1,10,11,39",Co-Education,"1,2",,,,
+12002,"GOVT HSS, MEENANGADI, WAYANAD 
+Pin: 673591 
+Phone No: 04936246500 
+Email ID: ghssmeenangadi@gmail.com",Government,"Meenangadi
+Sulthan Bathery",Wayanad,Sulthanbathery,"1,10,39",Co-Education,"1,2,4",,,,
+12004,"GOVT HSS, PANAMARAM, WAYANAD 
+Pin: 670721 
+Phone No: 9447540977 
+Email ID: principalghsspanamaram@gmail.com",Government,"Panamaram
+Mananthavadi",Wayanad,Mananthavady,"1,10,11,39",Co-Education,"1,2",,,,
+12005,"GOVT HSS, THARIODE, WAYANAD 
+Pin: 673122 
+Phone No: 04936250900 
+Email ID: ghsst12005@gmail.com",Government,"Thariode
+Vythiri",Wayanad,Kalpetta,"1,39",Co-Education,"1,2",,,,
+12006,"GOVT HSS, THALAPOYA, WAYANAD 
+Pin: 670644 
+Phone No: 04935294311 
+Email ID: principal12006@gmail.com",Government,"Thavinjal
+Mananthavadi",Wayanad,Mananthavady,"1,5,11,38",Co-Education,"1,2",,,,
+12007,"GOVT Model HSS, VELLAMUNDA, WAYANAD 
+Pin: 670731 
+Phone No: 04935232370 
+Email ID: principalgmhssvellamunda@gmail.com",Government,"Vellamunda
+Mananthavadi",Wayanad,Mananthavady,"1,11,34,36,39",Co-Education,"1,2",,,,
+12008,"GOVT HSS, PADINJARATHARA, WAYANAD 
+Pin: 673578 
+Phone No: 04936274566 
+Email ID: principalghsspthara@gmail.com",Government,"Padinjarathara
+Vythiri",Wayanad,Kalpetta,"1,11",Co-Education,1,,,,
+12009,"GOVT HSS, CHEERAL, SULTHAN BATHERY, WAYANAD 
+Pin: 673595 
+Phone No: 04936263386 
+Email ID: gmhssc@gmail.com",Government,"Nenmeni
+Sulthan Bathery",Wayanad,Sulthanbathery,"1,30,39",Co-Education,"1,2",,,,
+12010,"GHSS, MEPPADI, WAYANAD 
+Pin: 673577 
+Phone No: 04936281344 
+Email ID: ghssmeppadi12010@gmail.com",Government,"Meppadi
+Vythiri",Wayanad,Kalpetta,"1,12,38,39",Co-Education,"1,2",,,,
+12011,"GV HSS, MANANTHAVADI, WAYANAD 
+Pin: 670645 
+Phone No: 04935245500 
+Email ID: principalghssmtdy@gmail.com",Government,"Mananthavady(M)
+Mananthavadi",Wayanad,Mananthavady,"1,10,16,39",Co-Education,"1,2",,,,
+12012,"GOVT HSS, VALAT, WAYANAD 
+Pin: 670644 
+Phone No: 04935266983 
+Email ID: ghssvalat@gmail.com",Government,"Thavinjal
+Mananthavadi",Wayanad,Mananthavady,"1,11,38",Co-Education,"1,2",,,,
+12013,"GOVT VHSS, AMBALAVAYAL, WAYANAD 
+Pin: 673593 
+Phone No: 04936-260597 
+Email ID: plustwoambl@gmail.com",Government,"Ambalavayal
+Sulthan Bathery",Wayanad,Sulthanbathery,"1,11",Co-Education,"1,2",,,,
+12030,"GOVT. HSS, MULANKAV, NOOLPUZHA, WAYANAD 
+Pin: 673592 
+Phone No: 04936225050 
+Email ID: principal12030@yahoo.com",Government,"Noolpuzha
+Sulthan Bathery",Wayanad,Sulthanbathery,"1,11,39",Co-Education,"1,2",,,,
+12031,"GOVT. HSS, THRISSILERY, WAYANAD 
+Pin: 670646 
+Phone No: 04935250020 
+Email ID: ghssthrissilery12031@gmail.com",Government,"Thirunelli
+Mananthavadi",Wayanad,Mananthavady,"1,11,38",Co-Education,1,,,,
+12032,"GOVT. HSS, KATTIKULAM , WAYANAD 
+Pin: 670646 
+Phone No: 04935251210 
+Email ID: principal12032@gmail.com",Government,"Thirunelli
+Mananthavadi",Wayanad,Mananthavady,"1,10,39",Co-Education,"1,2",,,,
+12033,"GOVT. HSS, KAKKAVAYAL, WAYANAD 
+Pin: 673122 
+Phone No: 04936246440 
+Email ID: ghsskakkavayal@gmail.com",Government,"Muttil
+Vythiri",Wayanad,Kalpetta,"1,11,16,39",Co-Education,"1,2",,,,
+12034,"GOVT. HSS, PANANKADI, WAYANAD 
+Pin: 673591 
+Phone No: 04936248860 
+Email ID: ghsspanamkandy@gmail.com",Government,"Muttil
+Vythiri",Wayanad,Kalpetta,"1,6,39",Co-Education,"1,2",,,,
+12035,"GOVT. HSS, VADUVANCHAL, WAYANAD 
+Pin: 673581 
+Phone No: 04936218636 
+Email ID: ghssvaduvanchal12035@gmail.com",Government,"Ambalavayal
+Sulthan Bathery",Wayanad,Sulthanbathery,"1,11,38",Co-Education,"1,2,3",,,,
+12036,"GOVT. HSS, KOLERY, POOTHADI, WAYANAD 
+Pin: 673596 
+Phone No: 9447325923 
+Email ID: principalghsskolery@gmail.com",Government,"Poothadi
+Sulthan Bathery",Wayanad,Sulthanbathery,"1,34,39",Co-Education,1,,,,
+12037,"GHSS ANAPPARA, ANAPPARA, WAYANAD, 
+Pin: 673592 
+Phone No: 04936266627 
+Email ID: principalghssanapara@gmail.com",Government,"Nenmeni
+Sulthan Bathery",Wayanad,Sulthanbathery,"1,11,38",Co-Education,"1,3",,,,
+12038,"GHSS PERIKKALLOOR,PERIKKALLOOR,WAYANAD, 
+Pin: 673579 
+Phone No: 04936232782 
+Email ID: pricipalghssp@gmail.com",Government,"Mullankolly
+Sulthan Bathery",Wayanad,Sulthanbathery,"1,11,38",Co-Education,"1,2",,,,
+12039,"GHSS VYTHIRI, VYTHIRI, WAYANAD, 
+Pin: 673576 
+Phone No: 04936255628 
+Email ID: gvghssvythiri01@gmail.com",Government,"Vythiri
+Vythiri",Wayanad,Kalpetta,"1,10,39",Co-Education,"1,2",,,,
+12040,"GHSS ARATTUTHARA, ARATTUTHARA, WAYANAD, 
+Pin: 670646 
+Phone No: 04935215486 
+Email ID: principal12040@gmail.com",Government,"Mananthavady(M)
+Mananthavadi",Wayanad,Mananthavady,"1,21,38",Co-Education,"1,2",,,,
+12041,"GHSS NIRVARAM, NIRVARAM, WAYANAD, 
+Pin: 670721 
+Phone No: 04935220280 
+Email ID: principal12041@gmail.com",Government,"Panamaram
+Mananthavadi",Wayanad,Mananthavady,"1,15,39",Co-Education,1,,,,
+12050,"GHSS Achoor 
+Pin: 673575 
+Phone No: 04936255870 
+Email ID: ghssachoor14@gmail.com",Government,"Pozhuthana
+Vythiri",Wayanad,Kalpetta,"11,39",Co-Education,"1,2",,,,
+12051,"Govt. Higher Secondary School, Kalloor 
+Pin: 673592 
+Phone No: 04936270052 
+Email ID: ghsskalloor@gmail.com",Government,"Noolpuzha
+Sulthan Bathery",Wayanad,Sulthanbathery,"16,36",Co-Education,"1,2",,,,
+12052,"Govt. Sarvajana Vocational Higher Secondary School, Sulthan Bathery 
+Pin: 673592 
+Phone No: 04936-224109 
+Email ID: dhsesarvajana@gmail.com",Government,"SulthanBathery(M)
+Sulthan Bathery",Wayanad,Sulthanbathery,"1,39",Co-Education,"1,4",,,,
+12057,"Govt. Vocational Higher Secondary School, Kalpetta 
+Pin: 673121 
+Phone No: 04936205082 
+Email ID: gvhss12057@gmail.com",Government,"Kalpetta(M)
+Vythiri",Wayanad,Kalpetta,"1,39",Co-Education,"1,2",,,,
+12058,"Govt.HSS, Kottathara 
+Pin: 673124 
+Phone No: 8921045154 
+Email ID: ghsskottathara@gmail.com",Government,"Kottathara
+Vythiri",Wayanad,Kalpetta,"11,39",Co-Education,1,,,,
+12059,"GHSS, Valeri 
+Pin: 670645 
+Phone No: 04935277850 
+Email ID: ghssvaleri@gmail.com",Government,"Edavaka
+Mananthavadi",Wayanad,Mananthavady,39,Co-Education,1,,,,
+12061,"GTHSS Edathana 
+Pin: 670644 
+Phone No: 04935299488 
+Email ID: gthssedathana@gmail.com",Government,"Thavinjal
+Mananthavadi",Wayanad,Mananthavady,16,Co-Education,1,,,,
+12060,"GMRHSS for girls Kalpetta 
+Pin: 673124 
+Phone No: 04936284818 
+Email ID: gmrhsskalpetta@gmail.com",Residential,"Kaniyampetta
+Vythiri",Wayanad,Kalpetta,"1,11",Girls,1,,,,
+12063,"GHSS Tharuvana 
+Pin: 670645 
+Phone No: 04935232580 
+Email ID: ghsstharuvana@gmail.com",Government,"Vellamunda
+Mananthavadi",Wayanad,Mananthavady,"1,11",Co-Education,"1,3",,,,
+12003,"A.M.M.R.GOVT HSS, NALLOORNAD, KUNNAMANGALAM.P.O, WAYANAD, 670645 
+Pin: 670645 
+Phone No: 8078021556 
+Email ID: ammrghss@gmail.com",Residential,"Edavaka
+Mananthavadi",Wayanad,Mananthavady,"1,16,39",Boys,"1,2",,,,
+12042,"R.G.M.R HSS, Noolpuzha.P.O, Kalloor,Sulthan Bathery(Via) , NEC, 673592 
+Pin: 673592 
+Phone No: 04936270140 
+Email ID: rgmrhss@gmail.com",Residential,"Noolpuzha
+Sulthan Bathery",Wayanad,Sulthanbathery,"10,38",Co-Education,1,,,,
+12060,"GMRHSS for girls Kalpetta 
+Pin: 673124 
+Phone No: 04936284818 
+Email ID: gmrhsskalpetta@gmail.com",Residential,"Kaniyampetta
+Vythiri",Wayanad,Kalpetta,"1,11",Girls,1,,,,
